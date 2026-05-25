@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-tw-bg-main: #FAF9F6;
+  --color-tw-bg-card: #FFFFFF;
+  --color-tw-primary: #38A3A5;
+  --color-tw-primary-hover: #227C7D;
+  --color-tw-accent: #F4A261;
+  --color-tw-text-dark: #2B2D42;
+  --color-tw-text-muted: #6C757D;
+
+  --color-ca-bg-dashboard: #F3F4F6;
+  --color-ca-bg-surface: #FFFFFF;
+  --color-ca-border: #E5E7EB;
+  --color-ca-text-main: #111827;
+  --color-ca-text-subtle: #6B7280;
+  --color-ca-action-blue: #0284C7;
+  --color-ca-status-urgent: #EF4444;
+  --color-ca-status-pending: #F59E0B;
+  --color-ca-status-success: #10B981;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
